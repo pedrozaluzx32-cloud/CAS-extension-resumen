@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mi carpeta CAS — 1º BI</title>
+<meta name="claude:search" content="Carpeta CAS personal de una estudiante de 1º de Bachillerato Internacional. Reúne el cuestionario del perfil personal, las tres entrevistas de seguimiento con todas sus preguntas, experiencias y resultados de aprendizaje. Todo el texto se edita en la propia página. Incluye reproductor de música, foto de portada y un álbum horizontal de fotos. Es un portfolio digital o diario de CAS.">
+<meta name="theme-color" content="#607d8b">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;600&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#343638;--blue:#607d8b;--paper:#f7f6f3;--card:#fff;--taupe:#aa8d6d;--line:rgba(52,54,56,.14);--muted:#737777;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#ecebe7;--blue:#8fb0bf;--paper:#1f2326;--card:#2a3034;--taupe:#c9ad8a;--line:rgba(236,235,231,.16);--muted:#a3a8a8}}
+:root[data-theme="dark"]{--ink:#ecebe7;--blue:#8fb0bf;--paper:#1f2326;--card:#2a3034;--taupe:#c9ad8a;--line:rgba(236,235,231,.16);--muted:#a3a8a8}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 "DM Sans",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:30}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;padding:12px clamp(16px,5vw,64px);background:var(--paper);border-bottom:1px solid var(--line)}
+.brand{font:600 22px "Playfair Display",serif;border:0;background:none;color:inherit;cursor:pointer;padding:0}
+nav{display:flex;gap:4px;overflow-x:auto;max-width:100%}.tools{display:flex;gap:6px;flex-wrap:wrap}
+.pill{border:1px solid var(--line);background:transparent;color:inherit;border-radius:30px;padding:8px 14px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap;transition:.2s}
+.pill:hover,.pill.on{background:var(--blue);border-color:var(--blue);color:#fff}
+main{max-width:1100px;margin:auto;padding:0 clamp(16px,5vw,64px) 48px}
+.pg{display:none;padding-top:34px}.pg.on{display:block;animation:in .45s ease both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(46px,9vw,78px);margin:10px 0 14px}.eye{color:var(--blue);font-size:13px;font-weight:700;margin:0}
+.hero p{max-width:440px;color:var(--muted)}.acts{display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}
+.cover{position:relative;width:100%;aspect-ratio:4/5;max-height:460px;border:0;border-radius:28px;overflow:hidden;background:linear-gradient(145deg,#dce2e1,#b8c5c6 56%,#e0d2c2);display:grid;place-items:center;cursor:pointer;color:#343638;font:inherit;font-size:13px}
+.cover::before{content:"✈";font-size:88px;color:#fff;opacity:.85;transform:rotate(-12deg)}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.cover img:not([src]){display:none}
+.cover span{position:absolute;bottom:14px;background:#ffffffc4;padding:7px 13px;border-radius:20px;transition:.3s}.cover.has span{opacity:0}.cover.has:hover span{opacity:1}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:36px 0 10px}.sh h2{font-size:28px}.sh small{color:var(--muted)}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.shot{flex:0 0 min(270px,74%);aspect-ratio:4/3;border-radius:16px;border:1px dashed var(--line);background:var(--card) center/cover;scroll-snap-align:start;cursor:pointer;color:var(--muted);font:inherit;font-size:13px}.shot.has{border-style:solid;color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;text-align:left;color:inherit;cursor:pointer;min-height:140px;font:inherit;display:flex;flex-direction:column;gap:6px;transition:.25s}
+.card:hover{transform:translateY(-3px);border-color:var(--blue)}.card b{font:600 21px "Playfair Display",serif}.card small{color:var(--muted)}
+.pg h1.t{font-size:clamp(34px,6vw,54px);margin:18px 0 6px}.sub{color:var(--muted);margin:0 0 14px}
+.q{padding:18px 0;border-bottom:1px solid var(--line)}.q p{margin:0 0 9px;font-weight:700}.n{color:var(--taupe);margin-right:8px}
+textarea,input,select{width:100%;border:1px solid var(--line);border-radius:12px;background:var(--card);color:inherit;padding:11px 14px;font:inherit}textarea{min-height:84px;resize:vertical}
+.free:empty::before{content:attr(data-ph);color:var(--muted);font-weight:400}.free{display:inline-block;min-width:60%}
+body.edit [data-e]{outline:1px dashed var(--blue);outline-offset:3px;border-radius:4px}
+.xc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px;display:grid;gap:8px}.xr{display:flex;gap:8px}.xr select{flex:1}
+.mu{color:var(--muted)}footer{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-top:44px;padding-top:14px;border-top:1px solid var(--line)}
+#intro{position:fixed;inset:0;z-index:99;background:var(--paper);display:grid;place-content:center;justify-items:center;gap:22px;text-align:center;transition:transform .9s cubic-bezier(.7,0,.2,1)}#intro.go{transform:translateY(-100%)}
+#intro h2{font-size:clamp(34px,7vw,52px)}.ln{width:min(280px,70vw);height:1px;background:var(--line);position:relative}
+.ln i{position:absolute;top:-15px;left:0;font-style:normal;font-size:28px;color:var(--blue);animation:fly 2.4s ease-in-out forwards}@keyframes fly{to{left:calc(100% - 28px)}}
+#intro .pill{animation:fd .6s 2.2s both}@keyframes fd{from{opacity:0}}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,16px);background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:30px;opacity:0;transition:.3s;pointer-events:none;z-index:120;font-size:13px}.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+.star{background:var(--taupe);border-color:var(--taupe);color:#fff}
+.card.pj{grid-column:1/-1;background:var(--taupe);border-color:var(--taupe);color:#fff;min-height:104px}.card.pj small{color:#ffffffd9}
+.pl{display:flex;align-items:center;gap:8px;flex-basis:100%;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 8px}
+.pc{width:42px;height:42px;border-radius:8px;background:var(--line) center/cover;flex:none}
+.pt{flex:1;min-width:0;text-align:left;background:none;border:0;color:inherit;font:inherit;font-size:13px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;cursor:pointer}
+#pls{display:none;flex-basis:100%;max-height:38vh;overflow:auto}#pls.open{display:block}#pls .pill{margin-top:6px}
+.sr{display:flex;align-items:center;gap:10px;padding:6px;border-radius:10px;cursor:pointer}.sr.on{background:var(--card)}.sn{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cv2{width:38px;height:38px;border-radius:8px;background:var(--line) center/cover;display:grid;place-items:center;color:var(--muted);flex:none}
+.cv{aspect-ratio:4/3;border-radius:14px;overflow:hidden;display:grid;gap:2px;background:linear-gradient(145deg,#dce2e1,#b8c5c6 56%,#e0d2c2);place-items:center;width:100%}
+.cv.n0::before{content:"✈";font-size:44px;color:#fff;opacity:.85}.cv.n2{grid-template-columns:1fr 1fr}.cv.n3,.cv.n4{grid-template:1fr 1fr/1fr 1fr}.cv.n3>:first-child{grid-row:span 2}
+.cv img,.cv video,.gi img,.gi video{width:100%;height:100%;object-fit:cover;display:block}.xk small{color:var(--taupe)}.xk b{font-size:19px}
+.xr2{display:flex;gap:8px;margin:14px 0 10px}.xr2 select{flex:1}
+.xt{font:600 clamp(26px,5vw,38px) "Playfair Display",serif;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;padding:6px 0;margin-bottom:10px}
+.sm{font-size:13px;min-height:70px}.big{min-height:280px}.pg h3{font-size:22px;margin:26px 0 10px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:10px}.gal:empty{display:none}
+.gi{position:relative;border-radius:12px;overflow:hidden;background:var(--card);border:1px solid var(--line);aspect-ratio:1}.gi audio{width:100%;position:absolute;bottom:8px;left:0;padding:0 8px}.gi .pill{position:absolute;top:6px;right:6px;padding:2px 9px;background:var(--paper);color:var(--ink)}
+.rcs{display:flex;flex-wrap:wrap;gap:8px}.rc.lk{border-color:var(--taupe);box-shadow:inset 0 0 0 1px var(--taupe)}.rc.sel{background:var(--blue);border-color:var(--blue);color:#fff}
+.def{margin-top:14px;display:grid;gap:8px}.def:empty{display:none}.def p{margin:0;font-weight:700}.def small{color:var(--muted);font-size:13px}.def .pill{justify-self:start}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin:16px 0}.tp{display:none}.tp.on{display:block}
+.fr{display:grid;grid-template-columns:minmax(130px,.4fr) 1fr;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}.fr small{display:block;color:var(--muted)}.fr b{color:var(--blue)}
+@media(max-width:600px){.fr{grid-template-columns:1fr}}
+.pr{grid-template-columns:auto 1fr auto;align-items:center}.pr input+input{margin-top:6px}
+.av{width:64px;height:64px;border-radius:50%;border:1px dashed var(--line);background:var(--paper) center/cover;color:var(--muted);cursor:pointer;font-size:20px}.av.has{color:transparent;border-style:solid}
+.banw{position:relative;overflow:hidden;border-radius:22px;margin:14px 0 18px}
+.ban{display:block;width:100%;aspect-ratio:21/8;min-height:170px;border:0;position:relative;background:linear-gradient(145deg,#8fa6ad,#607d8b 60%,#aa8d6d) center/cover;cursor:pointer;color:#fff;font:inherit;font-size:13px}
+.ban::before{content:"✈";position:absolute;right:9%;top:18%;font-size:78px;opacity:.35;transform:rotate(-12deg)}.ban.has::before{display:none}
+.ban::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.45),transparent 65%)}
+.ban span{position:absolute;top:12px;right:14px;z-index:1;background:#ffffff40;padding:6px 12px;border-radius:20px;transition:.3s}.ban.has span{opacity:0}.ban.has:hover span{opacity:1}
+.bt{position:absolute;left:clamp(16px,4vw,36px);bottom:clamp(14px,3vw,26px);margin:0;z-index:2;color:#fff;font-size:clamp(34px,8vw,68px);pointer-events:none;text-shadow:0 2px 18px rgba(0,0,0,.35)}body.edit .bt{pointer-events:auto}
+.pg.on .ban{animation:sl 1s cubic-bezier(.2,.7,.2,1) both}.pg.on .bt{animation:st 1.3s .15s cubic-bezier(.2,.7,.2,1) both}
+@keyframes sl{from{opacity:0;transform:translateX(70%)}}@keyframes st{from{opacity:0;transform:translateX(min(80vw,700px))}}
+.txt{font:500 clamp(19px,3.4vw,23px)/1.75 "Cormorant Garamond",Georgia,serif;white-space:pre-wrap;border-left:2px solid var(--line);padding:2px 0 2px 16px;margin:14px 0;outline:0;max-width:64ch;transition:border-color .2s}
+.txt:focus{border-color:var(--blue)}.txt:empty::before{content:attr(data-ph);color:var(--muted);font-style:italic}
+.txt.free{display:block;min-width:0}.txt.sm{font-size:clamp(17px,3vw,20px);min-height:0}.txt.big{min-height:240px}.fr .txt{margin:0}
+.xh{border-radius:18px;overflow:hidden;margin:6px 0 4px}.xh:empty{display:none}.xh img,.xh video{width:100%;max-height:360px;object-fit:cover;display:block}
+.gi .cvb{right:auto;left:6px}.xr2 select{border:0;background:transparent;color:var(--taupe);font-weight:700;padding-left:0}
+</style></head>
+<body>
+<div id="intro"><h2>Mi carpeta CAS</h2><div class="ln"><i>✈</i></div><button class="pill" id="go">Entrar</button></div>
+<header class="top">
+<button class="brand" data-go="home">L.</button>
+<div class="tools"><button class="pill" id="ed">Editar textos</button><span hidden id="mu"></span><span hidden id="ms"></span></div>
+<nav><button class="pill" data-go="home">Inicio</button><button class="pill" data-go="perfil">Mi perfil</button><button class="pill" data-go="entrevistas">Entrevistas</button><button class="pill" data-go="experiencias">Experiencias</button><button class="pill" data-go="resultados">Aprendizajes</button><button class="pill star" data-go="proyecto">★ Proyecto CAS</button></nav>
+<div class="pl"><div class="pc" id="pc"></div><button class="pt" id="pt">Sin canciones</button><button class="pill" id="pv">⏮</button><button class="pill" id="pp">▶</button><button class="pill" id="pn">⏭</button></div><div id="pls"></div>
+</header>
+<main>
+<section class="pg on" id="pg-home">
+<div class="hero"><div>
+<p class="eye" data-e="h-eye">Creatividad · Actividad · Servicio</p>
+<h1 data-e="h-title">Mi carpeta CAS.</h1>
+<p data-e="h-desc">Aquí guardo mis experiencias, mis evidencias y lo que pienso de ellas. Es mi registro del Programa del Diploma.</p>
+<div class="acts"><button class="pill on" data-go="perfil">Mi perfil</button><button class="pill" data-go="entrevistas">Entrevistas</button></div></div>
+<button class="cover" data-img="cover"><img alt="Foto de portada"><span>Añadir foto de portada</span></button></div>
+<div class="sh"><h2 data-e="h-album">Álbum</h2><small>Toca un recuadro para añadir o cambiar la foto.</small></div>
+<div class="strip" id="strip"></div>
+<div class="sh"><h2 data-e="h-cont">Contenido</h2></div>
+<div class="grid">
+<button class="card pj" data-go="proyecto"><b data-e="cp">★ Proyecto CAS</b><small data-e="cps">Equipo, ficha, evidencias y reflexión del proyecto.</small></button>
+<button class="card" data-go="perfil"><b data-e="c1">Mi perfil personal</b><small data-e="c1s">Cuestionario de presentación.</small></button>
+<button class="card" data-go="entrevistas"><b data-e="c2">Entrevistas</b><small data-e="c2s">Tres entrevistas de seguimiento.</small></button>
+<button class="card" data-go="experiencias"><b data-e="c3">Experiencias</b><small data-e="c3s">Actividades, proyectos y evidencias.</small></button>
+<button class="card" data-go="resultados"><b data-e="c4">Aprendizajes</b><small data-e="c4s">Los siete resultados y sus evidencias.</small></button></div>
+</section>
+<div id="dyn"></div>
+<section class="pg" id="pg-entrevistas"><h1 class="t" data-e="t-ent">Entrevistas</h1><p class="sub">Elige una entrevista.</p><div class="grid" id="ents"></div></section>
+<section class="pg" id="pg-experiencias"><h1 class="t" data-e="t-exp">Experiencias</h1><p class="sub">Un registro por actividad, proyecto o servicio.</p><button class="pill on" id="xa">＋ Nueva experiencia</button><div class="grid" id="xl" style="margin-top:16px"></div></section><section class="pg" id="pg-exp"></section>
+<section class="pg" id="pg-proyecto"><button class="pill" data-go="home">← Volver</button><div class="banw"><button class="ban" data-img="pjc"><span>Añadir foto de portada</span></button><h1 class="bt" data-e="t-pj">Proyecto CAS</h1></div>
+<input class="xt" data-k="pjt" placeholder="Título del proyecto"><div class="txt free" contenteditable="plaintext-only" data-e="pjd" data-ph="De qué trata el proyecto, con tus propias palabras."></div>
+<div class="tabs"><button class="pill on" data-tb="0">Equipo</button><button class="pill" data-tb="1">Ficha</button><button class="pill" data-tb="2">Evidencias</button><button class="pill" data-tb="3">Reflexión</button></div>
+<div class="tp on" id="tp0"><div id="pt2"></div><button class="pill" id="pa2">＋ Añadir participante</button></div>
+<div class="tp" id="tp1"></div>
+<div class="tp" id="tp2"><div data-m="pj"></div></div>
+<div class="tp" id="tp3"><div class="txt big free" contenteditable="plaintext-only" data-e="pjr" data-ph="Reflexión sobre el proyecto"></div></div></section>
+<section class="pg" id="pg-resultados"><h1 class="t" data-e="t-res">Resultados de aprendizaje</h1><p class="sub">Anota la evidencia de cada resultado.</p><div id="rl"></div></section>
+<footer><span data-e="f1">Luz · 1º BI</span><span id="yr"></span></footer>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}},set=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const dbp=new Promise(r=>{try{const q=indexedDB.open('cas',1);q.onupgradeneeded=()=>q.result.createObjectStore('f');q.onsuccess=()=>r(q.result);q.onerror=()=>r(null)}catch(e){r(null)}});
+const idb=async(k,v)=>{const d=await dbp;if(!d)return;return new Promise(r=>{try{const s=d.transaction('f',v===undefined?'readonly':'readwrite').objectStore('f'),q=v===undefined?s.get(k):s.put(v,k);q.onsuccess=()=>r(q.result);q.onerror=()=>r()}catch(e){r()}})};
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t.h);t.h=setTimeout(()=>t.classList.remove('on'),2400)};
+const pick=(a,cb,m)=>{const i=document.createElement('input');i.type='file';i.accept=a;i.multiple=!!m;i.onchange=()=>i.files[0]&&cb(m?[...i.files]:i.files[0]);i.click()};
+const toUrl=f=>new Promise(r=>{const x=new FileReader();x.onload=()=>r(x.result);x.readAsDataURL(f)});
+const shrink=async(f,m=1400)=>{const b=await createImageBitmap(f),k=Math.min(1,m/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=b.width*k;c.height=b.height*k;c.getContext('2d').drawImage(b,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.85)};
+const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+const Q={
+perfil:['Cuestionario para el perfil personal de CAS',['¿Qué talentos tienes?','¿Qué te gusta hacer?','¿En qué habilidad o talento te gustaría mejorar?','¿Qué actividad realizas que pudiera formar parte del programa CAS?','¿En qué te gustaría participar?','Describe un momento en el que hayas ayudado a alguien o hayas contribuido a alguna causa.','Describe un momento en que alguien te ayudó.','¿Por qué problemáticas sociales sientes interés?','¿Conoces alguna asociación o colectivo con los que pudieras colaborar?','¿Sobre qué te gustaría aprender más?','¿Qué has querido practicar desde tu infancia pero todavía no lo has hecho?','¿Qué otras preguntas nos pueden servir de ayuda para conocerte mejor? Redacta dos y respóndelas.'],2],
+'entrevista-1':['Primera entrevista CAS',['¿Qué aspecto de CAS te plantea un mayor desafío?','¿Cómo crees que el programa de CAS contribuirá a tu crecimiento? ¿En qué medida esas áreas de crecimiento concuerdan con los atributos del perfil de la comunidad de aprendizaje del IB?','¿Qué has aprendido sobre las etapas de CAS, y cómo pueden ayudarte en CAS?','¿Cómo será tu planificación para lograr una distribución igualitaria de las áreas de CAS en tus experiencias?','¿Cuáles son tus principales intereses? ¿Cómo puedes incorporar dichos intereses en tu programa de CAS?','¿Cuáles son tus metas personales? ¿Cómo pueden alcanzarse mediante CAS?','¿Qué esperas obtener de CAS? ¿Qué te gustaría lograr?','¿Cómo puedes mejorar tus habilidades y talentos mediante CAS?','¿Qué rol crees que podrías desempeñar para lograr cambios positivos?','¿Cuáles son las cuestiones de importancia local que más te interesan o te preocupan? ¿Cómo podrías abordarlas en tu programa de CAS?','¿En qué medida estas cuestiones locales tienen también una importancia mundial?','¿Qué te gustaría hacer en Creatividad? ¿Y en Actividad? ¿Y en Servicio?','¿Qué ideas tienes para tu proyecto de CAS?','¿Puedes resumir cada uno de los resultados del aprendizaje con tus propias palabras?','¿Qué resultado del aprendizaje parece que podrías alcanzar con facilidad?','¿Qué resultado del aprendizaje podría suponer un desafío significativo?','¿Qué resultado del aprendizaje podrías abordar en el segundo año de tu programa de CAS?','¿Has pensado en cómo mantendrás pruebas de que estás participando en CAS y alcanzando los resultados del aprendizaje? ¿Y en qué tipo de pruebas?','¿Con qué frecuencia piensas utilizar la carpeta de CAS?','¿Cómo reflexionarás sobre tus experiencias de CAS? ¿Tienes algún modo de reflexionar favorito?']],
+'entrevista-2':['Segunda entrevista CAS',['¿Qué ha sido lo más edificante y beneficioso para ti hasta ahora en CAS?','¿Cuál ha sido un aspecto destacado de Creatividad? ¿Y de Actividad? ¿Y de Servicio?','¿Qué es lo que más te gustaría alcanzar en CAS? ¿Cómo puedes hacerlo?','¿Qué has desarrollado para tu proyecto de CAS? Puedes hablar de tus metas; con quién colaboras; si el proyecto implica Creatividad, Actividad, Servicio o una combinación de estas; tus funciones y responsabilidades; y tu progreso hasta la fecha.','¿Cuáles han sido los mayores desafíos para tu labor en CAS, y cómo los has superado? Y de no ser así, ¿en qué aspectos podrías necesitar ayuda en este momento?','¿Te has asegurado de que haya un equilibrio entre las tres áreas de CAS? En caso de que no, ¿cómo lo rectificarás?','¿Cómo has utilizado la reflexión para ganar conocimientos o comprensión?','¿Algunas de tus reflexiones incluyen los cuatro elementos (qué pasó, cómo te sientes, ideas, y preguntas)?','¿Puedes describir alguna situación en la que la reflexión sucediera de manera natural y sencilla?','¿De qué formas tus experiencias de CAS (incluido tu proyecto) te han ayudado a alcanzar uno o varios resultados del aprendizaje?','Resume una habilidad que hayas reforzado o desarrollado gracias a participar en una experiencia de CAS.','Explica algo que haya pasado en CAS que haya causado emociones vívidas (“Me entusiasmé mucho cuando…”; “Sentí tristeza cuando…”; “Me alegré mucho cuando…”).','Elige un resultado del aprendizaje y explica las pruebas que tienes de haberlo alcanzado y qué destaca como lo más significativo y memorable.','Describe lo que probablemente sobresaldrá como aspecto destacado de CAS de aquí a cinco años.']],
+'entrevista-3':['Tercera entrevista CAS',['¿Qué significó para ti participar en este proyecto?','¿Qué actividades significativas desarrollaste en el proyecto?','¿Hasta qué punto consideras haber alcanzado tus objetivos CAS durante los dos años?','¿Cómo integraste los tres elementos de CAS en tu experiencia (creatividad, actividad y servicio)?','¿Qué obstáculos encontraste en el desarrollo de tu proyecto, y cómo los solucionaste?','¿A partir de tu experiencia qué cualidades descubriste y/o desarrollaste y qué áreas necesitas mejorar?','¿Cómo te ha influido la planificación en tu proyecto?','¿Qué aprendizaje te ha permitido relacionarte y colaborar con otras personas?','¿Qué papel ha jugado la reflexión dentro de tu experiencia CAS?','¿En qué medida fuiste capaz de ser perseverante y cómo fue cambiando tu nivel de compromiso en tus proyectos y experiencias?','¿Qué recomendación harías a los futuros compañeros que puedan continuar con el proyecto?','¿Cómo podrías aplicar tu aprendizaje en CAS para tu vida diaria?','¿De qué manera(s) CAS te ha ayudado a entender asuntos de importancia global?']]};
+const R=['Identificar mis fortalezas y las áreas que quiero desarrollar.','Mostrar que asumo desafíos y desarrollo nuevas habilidades.','Mostrar cómo iniciar y planificar una experiencia de CAS.','Mostrar compromiso y perseverancia en mis experiencias.','Trabajar en colaboración y reconocer sus beneficios.','Mostrar compromiso con cuestiones de importancia global.','Reconocer y considerar la ética de mis decisiones y acciones.'];
+const qh=(id,i,q,f)=>`<div class="q"><p><span class="n">${i+1}.</span><span data-e="${id}${i}"${f?' class="free" data-ph="Escribe tu pregunta" contenteditable="plaintext-only"':''}>${q}</span></p><textarea data-k="${id}${i}" placeholder="Escribe tu respuesta"></textarea></div>`;
+$('#dyn').innerHTML=Object.entries(Q).map(([id,[t,a,f]])=>{let b=a.map((q,i)=>qh(id,i,q)).join('');for(let j=0;j<(f||0);j++)b+=qh(id,a.length+j,'',1);return `<section class="pg" id="pg-${id}"><button class="pill" data-go="${id=='perfil'?'home':'entrevistas'}">← Volver</button><h1 class="t" data-e="t-${id}">${t}</h1><p class="sub">${a.length+(f||0)} preguntas</p>${b}</section>`}).join('');
+$('#ents').innerHTML=['entrevista-1','entrevista-2','entrevista-3'].map((id,i)=>`<button class="card" data-go="${id}"><b>${Q[id][0]}</b><small>${Q[id][1].length} preguntas</small></button>`).join('');
+$('#rl').innerHTML=R.map((r,i)=>`<div class="q"><p><span class="n">${i+1}.</span><span data-e="r${i}">${r}</span></p><textarea data-k="r${i}" placeholder="Evidencias y experiencias relacionadas"></textarea></div>`).join('');
+$('#strip').innerHTML=[0,1,2,3,4,5].map(i=>`<button class="shot" data-img="s${i}">＋ Foto</button>`).join('');
+$('#yr').textContent=new Date().getFullYear();
+
+// textos y respuestas
+$$('[data-e]').forEach(e=>{const v=get('e:'+e.dataset.e);if(v!==null)e.textContent=v});
+$$('[data-k]').forEach(t=>{const v=get('a:'+t.dataset.k);if(v)t.value=v});
+let X=[];try{X=JSON.parse(get('x')||'[]')}catch(e){}
+const sx=()=>set('x',JSON.stringify(X));
+const rx0=()=>{$('#xl').innerHTML=X.map((x,i)=>`<div class="xc"><div class="xr"><select data-x="${i}" data-f="a">${['Creatividad','Actividad','Servicio'].map(a=>`<option${a==x.a?' selected':''}>${a}</option>`).join('')}</select><button class="pill" data-del="${i}">Eliminar</button></div><input data-x="${i}" data-f="t" placeholder="Título" value="${esc(x.t)}"><textarea data-x="${i}" data-f="d" placeholder="Qué hice, con quién y qué aprendí">${esc(x.d)}</textarea></div>`).join('')||'<p class="mu">Aún no hay experiencias registradas.</p>'};
+X.forEach(x=>{x.id??=''+Math.random().toString(36).slice(2,8);x.r??='';x.o??=[]});sx();
+document.addEventListener('input',e=>{const t=e.target;if(t.dataset.e)set('e:'+t.dataset.e,t.innerText);else if(t.dataset.k)set('a:'+t.dataset.k,t.value);else if(t.dataset.x){const x=X.find(x=>x.id==t.dataset.x);if(x){x[t.dataset.f]=t.value??t.innerText;sx()}}else if(t.dataset.p){const q=P.find(q=>q.id==t.dataset.p);if(q){q[t.dataset.f]=t.value;sp()}}});
+
+// navegación
+const go=n=>{let h=n;if(n.startsWith('exp-')){ox(n.slice(4));n='exp'}if(!$('#pg-'+n))n=h='home';if(n=='experiencias')rx();$$('.pg').forEach(p=>p.classList.toggle('on',p.id==='pg-'+n));const m=n.startsWith('entrevista')?'entrevistas':n=='exp'?'experiencias':n;$$('nav [data-go]').forEach(b=>b.classList.toggle('on',b.dataset.go===m));if(location.hash.slice(1)!==h)location.hash=h;scrollTo(0,0)};
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)return go(g.dataset.go);const d=e.target.closest('[data-del]');if(d){if(d.dataset.s){X.splice(d.dataset.del,1);sx();rx()}else{d.dataset.s=1;d.textContent='¿Seguro?'}}});
+addEventListener('hashchange',()=>go(location.hash.slice(1)||'home'));
+
+// edición en el momento
+let ed=false;$('#ed').onclick=()=>{ed=!ed;$$('[data-e]:not(.free)').forEach(e=>{try{e.contentEditable=ed?'plaintext-only':'false'}catch(x){e.contentEditable=ed}});document.body.classList.toggle('edit',ed);$('#ed').classList.toggle('on',ed);$('#ed').textContent=ed?'Terminar edición':'Editar textos'};
+
+// fotos
+const show=(el,u)=>{el.classList.add('has');if(el.dataset.img=='cover')el.querySelector('img').src=u;else el.style.backgroundImage=`url(${u})`};
+const bindImg=el=>{idb('img:'+el.dataset.img).then(u=>u&&show(el,u));el.onclick=()=>pick('image/*',async f=>{try{const u=await shrink(f);show(el,u);idb('img:'+el.dataset.img,u)}catch(e){toast('No se pudo cargar esa foto')}})};$$('[data-img]').forEach(bindImg);
+
+// música
+const au=new Audio(),mu=$('#mu');au.loop=true;au.volume=.6;let blob=null;
+au.onplay=au.onpause=()=>mu.textContent=au.paused?'♫ Música':'❚❚ Música';
+au.onerror=async()=>{if(blob&&!au.fb){au.fb=1;au.src=await toUrl(blob)}};
+idb('song').then(b=>{if(b){blob=b;au.src=URL.createObjectURL(b)}});
+const song=()=>pick('audio/*',f=>{blob=f;au.fb=0;au.src=URL.createObjectURL(f);idb('song',f);au.play().catch(()=>{});toast('Canción guardada en este navegador')});
+mu.onclick=()=>{if(!au.src)return song();au.paused?au.play().catch(()=>toast('No se pudo reproducir')):au.pause()};
+$('#ms').onclick=song;
+$('#go').onclick=()=>{$('#intro').classList.add('go');if(au.src)au.play().catch(()=>{});else toast('Pulsa ♫ Música para elegir tu canción');setTimeout(()=>$('#intro').remove(),1000)};
+// ---- experiencias, resultados, proyecto y reproductor
+const A=['Creatividad','Actividad','Servicio'],mm={};
+const RD=[['Identificar en uno mismo los puntos fuertes y las áreas en las que se necesita mejorar.','Los alumnos son capaces de verse a sí mismos como individuos con distintas habilidades, algunas más desarrolladas que otras.'],
+['Mostrar que se han afrontado desafíos y se han desarrollado nuevas habilidades en el proceso.','Un nuevo desafío puede ser una experiencia desconocida o la ampliación de una existente. Las habilidades desarrolladas o recién adquiridas pueden mostrarse mediante experiencias que el alumno no haya realizado antes o mediante mayores conocimientos en un área establecida.'],
+['Mostrar cómo iniciar y planificar una experiencia CAS.','Los alumnos pueden articular las etapas que van desde concebir una idea hasta ejecutar un plan para una experiencia o una serie de experiencias CAS. Esto puede hacerse en colaboración con otros participantes. Para mostrar su conocimiento y conciencia, los alumnos pueden basarse en una experiencia previa o poner en marcha una nueva idea o un nuevo proceso.'],
+['Mostrar compromiso y perseverancia en las experiencias de CAS.','Los alumnos muestran una participación regular y un compromiso activo en CAS.'],
+['Mostrar habilidades de trabajo en equipo y reconocer los beneficios del trabajo colaborativo.','Los alumnos son capaces de identificar, demostrar y discutir de manera crítica los beneficios y las dificultades de la colaboración que hayan aprendido mediante experiencias CAS.'],
+['Mostrar compromiso con cuestiones de importancia global.','Los alumnos son capaces de identificar y demostrar su comprensión de cuestiones globales, tomar decisiones responsables y realizar acciones adecuadas en respuesta a la cuestión, ya sea a escala local, nacional o internacional.'],
+['Reconocer y considerar el aspecto ético de las decisiones y las acciones.','Los alumnos muestran conciencia de las consecuencias de las decisiones y las acciones al planificar y llevar a cabo experiencias de CAS.']];
+const FQ=[['¿Qué?','Naturaleza del proyecto'],['¿Por qué?','Fundamentación'],['¿Para qué?','Metas. Objetivos. Propósitos'],['¿Cuánto?','Alcance. Encuadre'],['¿Dónde?','Espacio físico. Localización'],['¿Cómo?','Actividades. Metodología'],['¿Cuándo?','Cronograma. Tiempo'],['¿A quiénes?','Destinatarios'],['¿Quiénes?','Recursos humanos'],['¿Con qué?','Recursos materiales']];
+
+// archivos adjuntos (fotos, vídeos, audios)
+const src=i=>i.u||(i.s||=URL.createObjectURL(i.b));
+const sm=k=>idb('m:'+k,mm[k].map(({id,t,n,u,b})=>({id,t,n,u,b})));
+const rm=async k=>{const el=$(`[data-m="${k}"]`);if(!el)return;const m=mm[k]=(await idb('m:'+k))||[],x=X.find(x=>x.id==k);if(m.some(i=>!i.id)){m.forEach(i=>i.id||=Math.random().toString(36).slice(2,8));await sm(k)}const h=$('#xh'),cp=x&&m.find(i=>i.id==x.cv);if(h&&x)h.innerHTML=cp?(cp.t=='video'?`<video src="${src(cp)}" controls playsinline></video>`:`<img src="${src(cp)}" alt="">`):'';el.innerHTML=`<div class="gal">${m.map((i,j)=>`<div class="gi">${i.t=='image'?`<img src="${src(i)}" alt="">`:i.t=='video'?`<video src="${src(i)}" controls playsinline preload="metadata"></video>`:`<audio src="${src(i)}" controls></audio>`}${x&&i.t!='audio'?`<button class="pill cvb" data-cvp="${k}:${i.id}">${x.cv==i.id?'★':'☆'}</button>`:''}<button class="pill" data-rm="${k}:${j}">×</button></div>`).join('')}</div><button class="pill" data-ma="${k}">＋ Añadir fotos, vídeos o audios</button>`};
+const ma=k=>pick('image/*,video/*,audio/*',async fs=>{const m=mm[k]||(await idb('m:'+k))||[];for(const f of fs){const t=f.type.split('/')[0];if(!['image','video','audio'].includes(t))continue;try{const id=Math.random().toString(36).slice(2,8);m.push(t=='image'?{id,t,n:f.name,u:await shrink(f)}:{id,t,n:f.name,b:f})}catch(e){toast('No se pudo añadir '+f.name)}}mm[k]=m;await sm(k);rm(k)},1);
+
+// resultados de aprendizaje
+const chips=(c,on=[])=>`<div class="rcs">${RD.map((_,i)=>`<button class="pill rc${on.includes(i)?' lk':''}" data-rc="${c}:${i}">Resultado ${i+1}</button>`).join('')}</div><div class="def" id="d-${c}"></div>`;
+const sd=(c,i)=>{const d=$('#d-'+c);if(!d)return;const x=X.find(x=>x.id==c),n=X.filter(x=>x.o.includes(i)).length;d.innerHTML=`<b>Resultado ${i+1}</b><p>${RD[i][0]}</p><small>${RD[i][1]}</small>`+(x?`<button class="pill" data-lk="${c}:${i}">${x.o.includes(i)?'Quitar de esta experiencia':'Vincular a esta experiencia'}</button>`:`<small>Vinculado en ${n} experiencia${n==1?'':'s'}.</small><textarea data-k="r${i}" placeholder="Evidencias y experiencias relacionadas"></textarea>`);const t=d.querySelector('textarea');if(t)t.value=get('a:r'+i)||'';$$(`[data-rc^="${c}:"]`).forEach(b=>b.classList.toggle('sel',b.dataset.rc==c+':'+i))};
+$('#rl').innerHTML=chips('r');
+
+// experiencias
+const rx=()=>{$('#xl').innerHTML=X.map(x=>`<button class="card xk" data-xo="${x.id}"><div class="cv n0" data-cv="${x.id}"></div><small>${x.a}</small><b>${esc(x.t)||'Sin título'}</b></button>`).join('')||'<p class="mu">Aún no hay experiencias registradas.</p>';X.forEach(x=>idb('m:'+x.id).then(m=>{const e=$(`[data-cv="${x.id}"]`),c=(m||[]).find(i=>i.id==x.cv),v=c?[c]:(m||[]).filter(i=>i.t!='audio').slice(0,4);if(e&&v.length){e.className='cv n'+v.length;e.innerHTML=v.map(i=>i.t=='image'?`<img src="${src(i)}" alt="">`:`<video src="${src(i)}#t=.1" muted playsinline preload="metadata"></video>`).join('')}}))};
+const ox=id=>{const p=$('#pg-exp'),x=X.find(x=>x.id==id);if(!x||p.dataset.id==id)return;p.dataset.id=id;p.innerHTML=`<button class="pill" data-go="experiencias">← Volver</button><div class="xr2"><select data-x="${id}" data-f="a">${A.map(a=>`<option${a==x.a?' selected':''}>${a}</option>`).join('')}</select><button class="pill" data-xdel="${id}">Eliminar</button></div><div class="xh" id="xh"></div><input class="xt" data-x="${id}" data-f="t" placeholder="Título de la experiencia" value="${esc(x.t)}"><div class="txt sm" contenteditable="plaintext-only" data-x="${id}" data-f="d" data-ph="Qué hice, dónde, cuándo y con quién">${esc(x.d)}</div><h3>Reflexión</h3><div class="txt big" contenteditable="plaintext-only" data-x="${id}" data-f="r" data-ph="Qué pasó, cómo me sentí, qué aprendí y qué preguntas me quedan">${esc(x.r)}</div><h3>Evidencias</h3><p class="mu">Toca ☆ en una foto o vídeo para elegirla como portada.</p><div data-m="${id}"></div><h3>Resultados de aprendizaje</h3>${chips(id,x.o)}`;rm(id)};
+$('#xa').onclick=()=>{const x={id:''+Date.now(),a:'Creatividad',t:'',d:'',r:'',o:[]};X.push(x);sx();go('exp-'+x.id)};
+
+// proyecto CAS
+let P=[];try{P=JSON.parse(get('pp')||'[]')}catch(e){}
+const sp=()=>set('pp',JSON.stringify(P));
+const rp=()=>{$('#pt2').innerHTML=P.map(p=>`<div class="xc pr"><button class="av" data-img="pp${p.id}">＋</button><div><input data-p="${p.id}" data-f="n" placeholder="Nombre" value="${esc(p.n)}"><input data-p="${p.id}" data-f="r" placeholder="Rol o responsabilidad" value="${esc(p.r)}"></div><button class="pill" data-pdel="${p.id}">Quitar</button></div>`).join('')||'<p class="mu">Aún no hay participantes.</p>';$$('#pt2 [data-img]').forEach(bindImg)};
+$('#tp1').innerHTML=FQ.map(([a,b],i)=>`<div class="fr"><div><b>${a}</b><small>${b}</small></div><div class="txt" contenteditable="plaintext-only" data-e="pf${i}" data-ph="Escribe aquí">${esc(get('e:pf'+i)??get('a:pf'+i)??'')}</div></div>`).join('');
+$$('#tp1 [data-k]').forEach(t=>t.value=get('a:'+t.dataset.k)||'');
+rp();rx();rm('pj');['pjd','pjr'].forEach(k=>{const o=get('a:'+k),e=$(`[data-e="${k}"]`);if(o&&get('e:'+k)===null)e.textContent=o});
+
+// reproductor
+let PL=[],ci=-1;au.loop=false;
+const sv=()=>idb('pl',PL.map(({n,a,c})=>({n,a,c})));
+const plr=()=>{const s=PL[ci];$('#pt').textContent=s?s.n:'Sin canciones · toca para añadir';$('#pc').style.backgroundImage=s&&s.c?`url(${s.c})`:'none';$('#pp').textContent=au.paused?'▶':'❚❚';$('#pls').innerHTML=PL.map((s,i)=>`<div class="sr${i==ci?' on':''}" data-pi="${i}"><span class="cv2" data-pcv="${i}" style="background-image:${s.c?`url(${s.c})`:'none'}">${s.c?'':'＋'}</span><span class="sn">${esc(s.n)}</span><button class="pill" data-psd="${i}">×</button></div>`).join('')+'<button class="pill" id="pa">＋ Añadir canciones</button>'};
+const play=i=>{const s=PL[i];if(!s)return;ci=i;au.fb=0;au.src=s.u||=URL.createObjectURL(s.a);au.play().catch(()=>toast('No se pudo reproducir'));plr()};
+au.onplay=au.onpause=plr;au.onended=()=>play((ci+1)%PL.length);
+au.onerror=async()=>{const s=PL[ci];if(s&&!au.fb){au.fb=1;au.src=await toUrl(s.a);au.play().catch(()=>{})}};
+idb('pl').then(async l=>{PL=l||[];if(!PL.length){const b=await idb('song');if(b){PL=[{n:(b.name||'Mi canción').replace(/\.[^.]+$/,''),a:b,c:''}];sv()}}if(PL.length)ci=0;plr()});
+$('#pp').onclick=()=>{if(!PL.length)return $('#pls').classList.add('open');if(ci<0)play(0);else au.paused?au.play():au.pause()};
+$('#pv').onclick=()=>PL.length&&play((ci-1+PL.length)%PL.length);
+$('#pn').onclick=()=>PL.length&&play((ci+1)%PL.length);
+$('#pt').onclick=()=>{$('#pls').classList.toggle('open');plr()};
+$('#go').onclick=()=>{$('#intro').classList.add('go');if(PL.length)play(Math.max(ci,0));else toast('Toca la barra de música para añadir canciones');setTimeout(()=>$('#intro').remove(),1000)};
+
+document.addEventListener('click',async e=>{const c=s=>e.target.closest(s);let t;
+if(t=c('[data-xo]'))go('exp-'+t.dataset.xo);
+else if(t=c('[data-rc]')){const[k,i]=t.dataset.rc.split(':');sd(k,+i)}
+else if(t=c('[data-lk]')){const[k,i]=t.dataset.lk.split(':'),x=X.find(x=>x.id==k),n=+i;x.o=x.o.includes(n)?x.o.filter(v=>v!=n):[...x.o,n];sx();$(`[data-rc="${k}:${n}"]`).classList.toggle('lk',x.o.includes(n));sd(k,n)}
+else if(t=c('[data-cvp]')){const[k,j]=t.dataset.cvp.split(':'),x=X.find(x=>x.id==k);x.cv=x.cv==j?'':j;sx();rm(k)}
+else if(t=c('[data-ma]'))ma(t.dataset.ma);
+else if(t=c('[data-rm]')){if(t.dataset.s){const[k,j]=t.dataset.rm.split(':');const[r]=mm[k].splice(j,1),q=X.find(x=>x.id==k);if(q&&q.cv==r.id){q.cv='';sx()}await sm(k);rm(k)}else{t.dataset.s=1;t.textContent='¿Quitar?'}}
+else if(t=c('[data-xdel]')){if(t.dataset.s){const id=t.dataset.xdel;X=X.filter(x=>x.id!=id);sx();idb('m:'+id,[]);$('#pg-exp').dataset.id='';go('experiencias')}else{t.dataset.s=1;t.textContent='¿Seguro?'}}
+else if(t=c('[data-tb]')){$$('[data-tb]').forEach(b=>b.classList.toggle('on',b==t));$$('.tp').forEach((p,i)=>p.classList.toggle('on',i==t.dataset.tb))}
+else if(t=c('#pa2')){P.push({id:''+Date.now(),n:'',r:''});sp();rp()}
+else if(t=c('[data-pdel]')){if(t.dataset.s){P=P.filter(p=>p.id!=t.dataset.pdel);sp();rp()}else{t.dataset.s=1;t.textContent='¿Seguro?'}}
+else if(t=c('[data-psd]')){if(t.dataset.s){const i=+t.dataset.psd;PL.splice(i,1);if(i<ci)ci--;else if(i==ci){au.pause();ci=PL.length?0:-1}sv();plr()}else{t.dataset.s=1;t.textContent='¿Seguro?'}}
+else if(t=c('[data-pcv]'))pick('image/*',async f=>{PL[+t.dataset.pcv].c=await shrink(f,400);sv();plr()});
+else if(t=c('[data-pi]'))play(+t.dataset.pi);
+else if(t=c('#pa'))pick('audio/*',fs=>{fs.forEach(f=>PL.push({n:f.name.replace(/\.[^.]+$/,''),a:f,c:''}));if(ci<0)ci=0;sv();plr()},1)});
+go(location.hash.slice(1)||'home');
+</script>
+
+<!-- ===== PARCHE: Resumen CAS + áreas múltiples ===== -->
+<style>
+:root{--c1:var(--taupe);--c2:var(--blue);--c3:#8a9a7b}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--c3:#a5b894}}
+:root[data-theme="dark"]{--c3:#a5b894}
+.rs{max-width:680px}
+.rs-title{font:500 clamp(44px,11vw,76px)/1 "Cormorant Garamond",Georgia,serif;margin:20px 0 6px}
+.rs-total{font:500 clamp(19px,3.6vw,23px)/1.4 "Cormorant Garamond",Georgia,serif;font-style:italic;color:var(--muted);margin:0 0 30px}
+.rs-row{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto auto;column-gap:16px;width:100%;padding:28px 0 22px;border:0;border-top:1px solid var(--line);background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.rs-row:last-of-type{border-bottom:1px solid var(--line)}
+.rs-name{grid-row:1;display:flex;align-items:center;gap:12px;font-weight:500;font-size:17px;letter-spacing:.02em;align-self:end}
+.rs-sub{grid-row:2;color:var(--muted);font-size:13px}
+.rs-num{grid-row:1/3;grid-column:2;font:500 clamp(68px,17vw,108px)/.85 "Cormorant Garamond",Georgia,serif;color:var(--c)}
+.rs-bar{grid-row:3;grid-column:1/3;height:2px;margin-top:18px;background:var(--line);position:relative}
+.rs-bar i{position:absolute;inset:0 auto 0 0;background:var(--c);transition:width .8s cubic-bezier(.2,.7,.2,1)}
+.rs-dot{width:9px;height:9px;border-radius:50%;background:var(--c);position:relative;flex:none}
+.rs-dot::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--c);animation:rsp 2.4s ease-out infinite}
+@keyframes rsp{from{transform:scale(1);opacity:.55}to{transform:scale(3.4);opacity:0}}
+.rs-back{margin-bottom:4px}
+.rs-h{font:500 clamp(48px,12vw,84px)/1 "Cormorant Garamond",Georgia,serif;color:var(--c);margin:18px 0 4px}
+.rs-item{display:grid;grid-template-columns:76px 1fr;gap:16px;align-items:center;width:100%;padding:16px 0;border:0;border-top:1px solid var(--line);background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.rs-item:last-child{border-bottom:1px solid var(--line)}
+.rs-th{width:76px;height:76px;border-radius:50%;overflow:hidden;background:var(--line);display:grid;place-items:center;color:var(--muted);font-size:22px}
+.rs-th img,.rs-th video{width:100%;height:100%;object-fit:cover;display:block}
+.rs-it b{display:block;font-weight:500;font-size:17px}
+.rs-it small{display:block;color:var(--muted);margin-top:2px}
+.rs-it .rs-ds{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rs-it .rs-tg{color:var(--taupe)}
+.cats{flex:1;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.cats small{flex-basis:100%;color:var(--muted)}
+</style>
+<script>
+(()=>{
+const CATS=['Creatividad','Actividad','Servicio'],COL={Creatividad:'var(--c1)',Actividad:'var(--c2)',Servicio:'var(--c3)'};
+const cats=x=>{const c=(Array.isArray(x.cs)?x.cs:[x.a]).filter(v=>CATS.includes(v));return c.length?CATS.filter(v=>c.includes(v)):['Creatividad']};
+
+// Migración suave: las experiencias que ya tienes pasan a tener lista de áreas. No se borra nada.
+X.forEach(x=>{x.cs=cats(x);x.a=x.cs[0]});sx();
+
+// Botón en el menú, tarjeta en Inicio y sección nueva
+const nav=document.querySelector('nav'),bt=document.createElement('button');
+bt.className='pill';bt.dataset.go='resumen';bt.textContent='Resumen';
+nav.insertBefore(bt,nav.querySelector('[data-go="resultados"]'));
+const hc=document.createElement('button');hc.className='card';hc.dataset.go='resumen';
+hc.innerHTML='<b>Resumen</b><small>Creatividad, Actividad y Servicio de un vistazo.</small>';
+document.querySelector('#pg-home .grid').appendChild(hc);
+const sec=document.createElement('section');sec.className='pg';sec.id='pg-resumen';
+document.querySelector('main').insertBefore(sec,document.querySelector('footer'));
+
+// Pantalla Resumen
+let view=null;
+const thumb=async x=>{const m=(await idb('m:'+x.id))||[],c=m.find(i=>i.id==x.cv)||m.find(i=>i.t!='audio');
+  return !c?'✈':c.t=='image'?`<img src="${src(c)}" alt="">`:`<video src="${src(c)}#t=.1" muted playsinline preload="metadata"></video>`};
+const draw=async()=>{
+  const n=X.length,has=c=>X.filter(x=>cats(x).includes(c));
+  if(!view){
+    sec.innerHTML=`<div class="rs"><h1 class="rs-title">Resumen</h1>
+    <p class="rs-total">${n} ${n==1?'experiencia':'experiencias'} en total. Toca un área para verla.</p>
+    ${CATS.map(c=>{const k=has(c).length,p=n?Math.round(k/n*100):0;
+      return `<button class="rs-row" style="--c:${COL[c]}" data-rs="${c}"><span class="rs-name"><span class="rs-dot"></span>${c}</span><span class="rs-sub">${k==1?'1 experiencia':k+' experiencias'}, el ${p}% de tu carpeta</span><span class="rs-num">${k}</span><span class="rs-bar"><i style="width:0" data-w="${p}"></i></span></button>`}).join('')}</div>`;
+    requestAnimationFrame(()=>requestAnimationFrame(()=>sec.querySelectorAll('[data-w]').forEach(i=>i.style.width=i.dataset.w+'%')));
+  }else{
+    const l=has(view);
+    sec.innerHTML=`<div class="rs" style="--c:${COL[view]}"><button class="pill rs-back" data-rsback>← Resumen</button><h1 class="rs-h">${view}</h1>
+    <p class="rs-total">${l.length==1?'1 experiencia':l.length+' experiencias'}</p>
+    ${l.map(x=>{const o=cats(x).filter(v=>v!=view);
+      return `<button class="rs-item" data-xo="${x.id}"><span class="rs-th" data-th="${x.id}">✈</span><span class="rs-it"><b>${esc(x.t)||'Sin título'}</b>${x.d?`<small class="rs-ds">${esc(x.d)}</small>`:''}${o.length?`<small class="rs-tg">También en ${o.join(' y ')}</small>`:''}</span></button>`}).join('')||'<p class="mu">Aún no hay experiencias en esta área. Márcala en alguna experiencia y aparecerá aquí.</p>'}</div>`;
+    l.forEach(async x=>{const e=sec.querySelector(`[data-th="${x.id}"]`);if(e)e.innerHTML=await thumb(x)});
+  }
+};
+
+// Áreas múltiples dentro de cada experiencia
+const paint=(w,x)=>{const on=cats(x);
+  w.innerHTML=CATS.map(c=>`<button class="pill cat${on.includes(c)?' on':''}" data-cat="${c}">${on.includes(c)?'✓ ':''}${c}</button>`).join('')+'<small>Puedes marcar una, dos o las tres.</small>'};
+const pe=document.querySelector('#pg-exp');
+new MutationObserver(()=>{
+  const x=X.find(x=>x.id==pe.dataset.id),bar=pe.querySelector('.xr2');
+  if(!x||!bar||bar.querySelector('.cats'))return;
+  x.cs=cats(x);
+  const sel=bar.querySelector('select');sel.style.display='none';
+  const w=document.createElement('div');w.className='cats';bar.insertBefore(w,sel);paint(w,x);
+}).observe(pe,{childList:true});
+
+// En la lista de Experiencias, mostrar todas las áreas de cada una
+const lab=()=>document.querySelectorAll('#xl [data-xo]').forEach(el=>{
+  const x=X.find(x=>x.id==el.dataset.xo),s=el.querySelector('small');
+  if(x&&s){const t=cats(x).join(', ');if(s.textContent!==t)s.textContent=t}});
+new MutationObserver(lab).observe(document.querySelector('#xl'),{childList:true,subtree:true});lab();
+
+// Clics
+document.addEventListener('click',e=>{
+  let t;
+  if(t=e.target.closest('[data-rs]')){view=t.dataset.rs;draw();scrollTo(0,0)}
+  else if(e.target.closest('[data-rsback]')){view=null;draw();scrollTo(0,0)}
+  else if(e.target.closest('[data-go="resumen"]')){view=null;draw()}
+  else if(t=e.target.closest('[data-cat]')){
+    const x=X.find(x=>x.id==pe.dataset.id);if(!x)return;
+    const c=t.dataset.cat,cur=cats(x),next=CATS.filter(v=>v==c?!cur.includes(c):cur.includes(v));
+    if(!next.length)return toast('Deja al menos un área marcada');
+    x.cs=next;x.a=next[0];sx();paint(t.parentElement,x);
+  }
+});
+addEventListener('hashchange',()=>{if(location.hash.slice(1)=='resumen'){view=null;draw()}});
+})();
+</script>
+</body></html>
